@@ -1,0 +1,223 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#ifndef APSTUDIO_INVOKED
+#include "targetver.h"
+#endif
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// 中文(简体，中国) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_CHS)
+LANGUAGE LANG_CHINESE, SUBLANG_CHINESE_SIMPLIFIED
+#pragma code_page(936)
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#ifndef APSTUDIO_INVOKED\r\n"
+    "#include ""targetver.h""\r\n"
+    "#endif\r\n"
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "#define _AFX_NO_SPLITTER_RESOURCES\r\n"
+    "#define _AFX_NO_OLE_RESOURCES\r\n"
+    "#define _AFX_NO_TRACKER_RESOURCES\r\n"
+    "#define _AFX_NO_PROPERTY_RESOURCES\r\n"
+    "\r\n"
+    "#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)\r\n"
+    "LANGUAGE 9, 1\r\n"
+    "#pragma code_page(936)\r\n"
+    "#include ""res\\AtmFabricsDetect.rc2""  // non-Microsoft Visual C++ edited resources\r\n"
+    "#include ""afxres.rc""     // Standard components\r\n"
+    "#endif\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_DIALOG_AREA DIALOGEX 0, 0, 482, 356
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "面积检测"
+FONT 10, "宋体", 0, 0, 0x0
+BEGIN
+    PUSHBUTTON      "取消",IDCANCEL,424,287,43,59
+    CONTROL         "",IDC_PIC,"Static",SS_BLACKFRAME,7,7,286,243
+    PUSHBUTTON      "检测",IDC_BUTTON_TEST,315,287,43,59
+    PUSHBUTTON      "应用",IDC_BUTTON_SAVE,370,287,43,59
+    LTEXT           "",IDC_STATIC_CHECKRESULT,17,272,269,71
+    GROUPBOX        "检测结果",IDC_STATIC,7,258,287,91
+END
+
+IDD_DIALOG_STAINDETECT DIALOGEX 0, 0, 466, 397
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "一维测量"
+FONT 10, "宋体", 0, 0, 0x0
+BEGIN
+    PUSHBUTTON      "取消操作",IDCANCEL,419,357,43,25
+    CONTROL         "",IDC_PIC,"Static",SS_BLACKFRAME,7,22,286,359
+    PUSHBUTTON      "检测",IDC_BUTTON_TEST,311,357,43,25
+    PUSHBUTTON      "保存参数",IDC_BUTTON_SAVE,365,357,43,25
+    LTEXT           "",IDC_STATIC_CHECKRESULT,330,267,113,60
+    GROUPBOX        "检测结果",IDC_STATIC,319,249,133,91
+    SCROLLBAR       IDC_SCROLLBAR_HOR,0,384,285,11,NOT WS_VISIBLE
+    SCROLLBAR       IDC_SCROLLBAR_VER,294,17,10,363,SBS_VERT | NOT WS_VISIBLE
+    LTEXT           "显示方式",IDC_STATIC,91,7,31,8
+    CONTROL         "合适",IDC_RADIO_AUTO,"Button",BS_AUTORADIOBUTTON | WS_GROUP,125,6,31,10
+    CONTROL         "原始",IDC_RADIO_NORM,"Button",BS_AUTORADIOBUTTON,162,6,31,10
+    CONTROL         "缩放模式",IDC_RADIO_SETRATE,"Button",BS_AUTORADIOBUTTON | NOT WS_VISIBLE,26,244,43,10
+    EDITTEXT        IDC_EDIT_SHOWRATE_X,105,241,36,14,ES_AUTOHSCROLL | NOT WS_VISIBLE | WS_DISABLED
+    EDITTEXT        IDC_EDIT_SHOWRATE_Y,165,241,40,14,ES_AUTOHSCROLL | NOT WS_VISIBLE | WS_DISABLED
+    LTEXT           "横向",IDC_STATIC,83,244,16,8,NOT WS_VISIBLE
+    LTEXT           "纵向",IDC_STATIC,145,244,16,8,NOT WS_VISIBLE
+    COMBOBOX        IDC_COMBO_CHNNEL,369,10,69,43,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "图像通道：",IDC_STATIC,324,12,38,8
+    CONTROL         "边界",IDC_RADIO_MARGIN,"Button",BS_AUTORADIOBUTTON | NOT WS_VISIBLE | WS_GROUP,87,260,31,10
+    CONTROL         "填充",IDC_RADIO_FILL,"Button",BS_AUTORADIOBUTTON | NOT WS_VISIBLE,130,260,31,10
+    PUSHBUTTON      "画矩形",IDC_BTN_RECT,324,38,38,27
+    COMBOBOX        IDC_EDGE,369,86,69,30,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "边缘极性",IDC_STATIC,331,89,31,8
+    LTEXT           "矩形角度",IDC_STATIC,369,47,31,8
+    EDITTEXT        IDC_EDIT_YZ,369,103,69,14,ES_AUTOHSCROLL
+    LTEXT           "边缘阈值",IDC_STATIC,331,108,31,8
+    EDITTEXT        IDC_EDIT_LB,369,121,69,14,ES_AUTOHSCROLL
+    LTEXT           "滤波系数",IDC_STATIC,331,126,31,8
+    EDITTEXT        IDC_EDIT_BZZ,369,195,47,14,ES_AUTOHSCROLL
+    LTEXT           "标准值",IDC_STATIC,339,197,23,8
+    EDITTEXT        IDC_EDIT_GC,369,215,47,14,ES_AUTOHSCROLL
+    LTEXT           "公差",IDC_STATIC,346,216,16,8
+    EDITTEXT        IDC_EDIT_XSJD,369,138,47,14,ES_AUTOHSCROLL
+    LTEXT           "像素精度",IDC_STATIC,331,141,31,8
+    EDITTEXT        IDC_EDIT_BZZCHCEKV,369,177,47,14,ES_AUTOHSCROLL | ES_READONLY
+    EDITTEXT        IDC_EDIT_ANGELE,402,43,36,14,ES_AUTOHSCROLL
+    LTEXT           "参考值",IDC_STATIC,339,179,23,8
+    GROUPBOX        "",IDC_STATIC,317,28,132,43
+    GROUPBOX        "",IDC_STATIC,319,76,133,84
+    GROUPBOX        "",IDC_STATIC,319,163,133,78
+    LTEXT           "mm",IDC_STATIC,419,139,14,8
+    LTEXT           "mm",IDC_STATIC,419,179,14,8
+    LTEXT           "mm",IDC_STATIC,419,197,14,8
+    LTEXT           "mm",IDC_STATIC,419,217,14,8
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO
+BEGIN
+    IDD_DIALOG_AREA, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 475
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 349
+    END
+
+    IDD_DIALOG_STAINDETECT, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 459
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 390
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 10,1,3,60
+ PRODUCTVERSION 10,1,3,60
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x4L
+ FILETYPE 0x2L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "080404e4"
+        BEGIN
+            VALUE "Comments", "1.初始版本 2.聚武升级 3.增加针孔判断"
+            VALUE "FileDescription", "20220123_release_vc11"
+            VALUE "FileVersion", "10.1.3.60"
+            VALUE "InternalName", "AtmFabricsDetect.dll"
+            VALUE "LegalCopyright", "TODO: (c) All rights reserved."
+            VALUE "OriginalFilename", "AtmFabricsDetect.dll"
+            VALUE "ProductName", "TODO: <表面检测程序>"
+            VALUE "ProductVersion", "10.1.3.60"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x804, 1252
+    END
+END
+
+#endif    // 中文(简体，中国) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#define _AFX_NO_SPLITTER_RESOURCES
+#define _AFX_NO_OLE_RESOURCES
+#define _AFX_NO_TRACKER_RESOURCES
+#define _AFX_NO_PROPERTY_RESOURCES
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+LANGUAGE 9, 1
+#pragma code_page(936)
+#include "res\AtmFabricsDetect.rc2"  // non-Microsoft Visual C++ edited resources
+#include "afxres.rc"     // Standard components
+#endif
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+
